@@ -1,4 +1,4 @@
-# Spring Security Filters 란?
+# Spring Security Filters란?
 - 일련의 Spring 보안 필터는 각 요청을 가로채고 함께 작동하여 인증이 필요한지 여부를 식별합니다.
 
 ## Authentication
