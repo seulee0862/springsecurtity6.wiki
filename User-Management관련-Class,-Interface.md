@@ -22,3 +22,7 @@
 ---
 
 <img width="1437" alt="Screenshot 2024-02-27 at 10 24 42 AM" src="https://github.com/seulee0862/springsecurtity6/assets/84488007/a75a8838-c5e9-419c-88e9-fc60e0c99dec">
+
+---
+
+<img width="1411" alt="Screenshot 2024-02-27 at 2 42 36 PM" src="https://github.com/seulee0862/springsecurtity6/assets/84488007/1e975daa-f793-45a2-8168-3aafa4b323f5">
