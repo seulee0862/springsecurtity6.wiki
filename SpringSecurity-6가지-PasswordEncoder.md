@@ -3,6 +3,7 @@
 ## BCryptPasswordEncoder
 - 1999년에 발명된 Bcrypt 해싱알고리즘 사용합니다.
 - Log round(암호화 강도라고 이해)에 따라 암호화의 강도가 더 높아지는 특징을 갖고있습니다.
+$2a$10$u2KmEOaJyTs9/KyF8ldzI.b56mYJshYaC7fHDDwdHdr7ioNTMKWTW <- 여기서 $2a$10의 10이 로그라운드를 뜻합니다.
 
 ## SCryptPAsswordEncoder
 - Bcrpyt보다 더 강력한 암호화 기법입니다.   
