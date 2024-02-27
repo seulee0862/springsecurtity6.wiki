@@ -2,12 +2,13 @@
 
 1) user의 보안 페이지 접근 첫 시도요청
 
-2) AuthorizationFilter, DefaulLoginPageGeneratingFilter와 같은 필터들에의해 유저의 로그인여부 식별 및 로그인페이지 redirect처리 됩니다.
+2) AuthorizationFilter, DefaulLoginPageGeneratingFilter와 같은 필터들에의해 
+유저의 로그인여부 식별 및 로그인페이지 redirect처리 됩니다.
 
 3) user가 입력한 credential이 Spriing Security Filter에의해 인터셉터 됩니다.
 
-4) AuthenticationManager가 로그인 form object로부터 name, passwrd를 추출한후 ProviderManager의 authenticate() method에 의해
-UsernamePasswordAuthenticationToken 생성합니다.
+4) AuthenticationManager가 로그인 form object로부터 name, passwrd를 추출한후 
+ProviderManager의 authenticate() method에 의해\UsernamePasswordAuthenticationToken 생성합니다.
 
 5) 인증 관리자의 구현체인 providerManager는 지정된 인증 개체 스타일을 지원하는 사용 가능한 인증 제공자 목록을 식별합니다.
 
