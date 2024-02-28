@@ -6,6 +6,7 @@
 
 ## AuthenticationManager
 - 필터의 요청을 받으면 사용 가능한 인증 제공자에게 사용자 세부 정보의 유효성 검사를 위임합니다. 사용 가능한 모든 인증 제공자를 관리하는 것은 인증 관리자의 책임입니다.
+- 만약 Spring Security 프레임워크로 충족되지 않는 사용자 정의 인증 요구 사항이 있다면, 인터페이스를 직접 구현함으로써 새로운 인증 로직을 구축할 수 있습니다.
 
 ## AuthenticationProvider
 - AuthenticationProviders는 인증을 위해 사용자 세부 정보를 검증하는 핵심 로직을 모두 갖추고 있습니다
