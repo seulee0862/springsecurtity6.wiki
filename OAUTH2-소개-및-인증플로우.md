@@ -38,3 +38,8 @@
 - client_id &client_secret - 인증 서버에 등록된 클라이언트 자격 증명입니다. 이는 사용자 자격 증명이 아니라는 점에 유의하세요.
 - grant_type - 사용된 권한 부여 유형의 종류를 식별하는 'authorization _code' 값과 함께응답
 - redirection_uri
+
+
+--- 
+### 참고자료
+- [OAUTH2 공식문서](https://oauth.net/2/)
